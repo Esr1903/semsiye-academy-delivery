@@ -1,0 +1,52 @@
+.compareBox { background:#fffef9; padding:1rem; border:1px solid #dadfce; border-radius:1rem; margin:1rem 0; overflow-wrap:anywhere; }
+.compareBox a { text-decoration:underline; }
+.compareBox button,.school .pick { background:#ebefdf; color:#254530; padding:.6rem; border-radius:.6rem; margin:.5rem; }
+.school .pick,.school .cardBottom button { position:relative; z-index:1; }
+.school .pick[aria-pressed=true] { background:#f8e6b8; }
+.school .pick:disabled { opacity:.6; }
+.compareBox > div { overflow:auto; max-height:62vh; margin-block:.75rem; }
+.compareBox table { width:100%; border-collapse:separate; }
+.compareBox th,.compareBox td { padding:.65rem; min-width:14rem; text-align:left; vertical-align:top; border-bottom:1px solid #ddd; }
+.compareBox th { background:#eef0df; position:sticky; left:0; min-width:7rem; max-width:9rem; }
+.compareBox thead th { top:0; left:auto; background:#28543f; color:white; z-index:1; }
+.compareBox thead th:first-child { left:0; z-index:2; }
+.programFilters { display:flex; flex-wrap:wrap; align-items:center; gap:.8rem; margin-top:1rem; }
+.programFilters select { padding:.6rem; margin-left:.35rem; background:#fffef9; border-radius:.5rem; border:1px solid #bdc9b9; max-width:100%; }
+.study summary { cursor:pointer; font-weight:600; text-decoration:underline; }
+@media(max-width:40rem){ .compareBox td,.compareBox thead th { min-width:10rem; font-size:.85rem; } .compareBox th:first-child { min-width:5rem; max-width:5rem; font-size:.78rem; } .programFilters label { width:100%; } }
+.offers { padding-bottom: 3rem; }
+.offers .intro { padding: 1.5rem 0; }
+.offers .intro img { height: 12rem; }
+.facets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .95rem;
+  padding: 1.25rem;
+  border: 1px solid #dedfd2;
+  border-radius: 1rem;
+  background: #fffefa;
+}
+.facets label { font-size: .84rem; font-weight: 600; }
+.facets select {
+  display: block;
+  width: 100%;
+  border: 1px solid #ccd2c4;
+  border-radius: .5rem;
+  font-size: .95rem;
+  font-weight: 400;
+  padding: .65rem;
+  margin-top: .3rem;
+  background: white;
+}
+.offers .cardTop { align-items: center; margin-left: 0; font-size: .88rem; }
+.offers .school p { margin-bottom: .25rem; }
+.offers .school small { margin-bottom: 1.4rem; }
+.offers .period { background: #faf0d6; padding: .9rem; border-radius: .7rem; margin-top: 1rem; }
+.period a { display: block; text-decoration: underline; font-size: .9rem; }
+.topic { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid #dedfd2; }
+@media (max-width: 48rem) {
+  .facets { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .8rem; gap: .65rem; }
+  .offers .intro { padding: 1.5rem 0; }
+  .offers .intro img { height: 5rem; }
+  .facets select { padding: .55rem .25rem; font-size: .86rem; }
+}

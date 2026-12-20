@@ -1,0 +1,74 @@
+# Yerel ortam, anahtarlar ve kimlik bilgileri
+.env
+.env.*
+.envrc
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python ve test önbellekleri
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node, Vite ve tarayıcı testleri
+node_modules/
+.vite/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+playwright/.auth/
+
+# SQLite ve arama indeksleri
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-*
+*.sqlite3-*
+*.db-*
+*.faiss
+indexes/
+model-cache/
+
+# Özel belgeler, ham kaynaklar ve deney çıktıları
+uploads/
+private/
+cv/
+cvs/
+*.pdf
+!/docs/PROJECT_REPORT.pdf
+*.docx
+!/docs/PROJECT_REPORT.docx
+
+data/raw/
+data/local/
+data/extracted/
+runs/
+logs/
+*.log
+
+# İşletim sistemi ve editör
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+data/guides/
+data/opportunities/
+evaluation/**/*.json
+docs/report/assets/
+*.zip

@@ -1,0 +1,70 @@
+ŞEMSİYE ACADEMY
+Yapay Zekâ Destekli Dijital Eğitim Danışmanlığı Platformu
+
+1. Projenin tanımı
+
+Şemsiye Academy, yurt içinde veya yurt dışında lisans, yüksek lisans ya da doktora yapmak isteyen öğrencilerin üniversite ve program seçmesine, akademik fırsatları incelemesine ve başvuru hazırlığını planlamasına yardımcı olan yapay zekâ destekli bir dijital eğitim danışmanlığı platformudur. Kabul sonrasında öğrenciyi konaklama, ulaşım ve kampüs yaşamına ilişkin resmî kaynaklara yönlendirir.
+
+2. Problem tanımı
+
+Bir öğrenci üniversite seçerken aynı anda üç soruya cevap arar. Hangi program eğitim hedefime uygun? Başvurmak için hangi şartları sağlamalıyım? Kabul edilirsem eğitim ve yaşam giderlerini nasıl karşılayacağım?
+
+Bu soruların yanıtları çoğu zaman farklı birimlerin elindedir. Bölüm sayfası dersleri tanıtır, enstitü sınav koşullarını açıklar, uluslararası öğrenci ofisi belge listesini yayımlar. Bursun ayrı bir takvimi olabilir. Öğrenci bir koşulun kendisi için geçerli olup olmadığını öğrenmek üzere öğrenci işleriyle, kayıt bürosuyla veya bir akademisyenle ayrıca yazışabilir. Ücretli danışmanlığa erişim bütçeye bağlıdır ve alınan hizmetin kapsamı değişebilir.
+
+Dağınıklığın öğrenci açısından sonucu, karar verirken önemli bir koşulu gözden kaçırabilmesidir. Örneğin programın son başvuru tarihini bilen bir aday, burs başvurusunun daha erken kapandığını fark etmeyebilir. Dil sınavına zamanında girse bile sonuç belgesini teslim gününe yetiştiremeyebilir. Yanlış dönemin ücretini esas alan bir aile de eğitim bütçesini eksik hesaplayabilir.
+
+3. Projenin amacı
+
+Projenin amacı, öğrencinin aynı bilgileri tekrar tekrar aramak için harcadığı zamanı ve dışarıdan danışmanlık alma ihtiyacını azaltmaktır. Bu amaçla öğrenci, bir programı incelerken koşulun dayandığı belgeye erişebilir, kendi bilgileriyle karşılaştırabilir ve eksik hazırlığı tarihli bir göreve dönüştürebilir. Zaman ve maliyet üzerindeki etkiyi ölçmek için ayrıca kullanıcı çalışması gerekir.
+
+4. Hedef kitle
+
+Lisans adayları ve aileleri için eğitim dili, ücret ve şehirdeki yaşam koşulları birlikte önem taşır. Yüksek lisans ve doktora adayları bunlara araştırma alanını, olası danışmanı ve bilimsel çalışma ortamını ekler. Burs, staj veya araştırma projesi arayan öğrenciler ise hangi çağrıya hangi tarihte ve hangi belgelerle başvurabileceklerini bilmek ister.
+
+5. Sorunlar ve çözümler
+
+1. Üniversite bilgileri farklı sayfalarda. Öğrenci kurumları ülke, şehir ve adla arar. Dizin kaydından kurumun sitesine geçer.
+
+2. Koşulu hangi birimin açıkladığı belirsiz. Öğrenci kaynak bağlantısını ve belge bölümünü inceler. Gerekirse ilgili ofisten teyit alır.
+
+3. Danışmanlık maliyeti erişimi zorlaştırabilir. Öğrenci yerel danışmana Türkçe soru sorar. Kaynak ve inceleme tarihine bakar.
+
+4. Benzer programlar farklı adayları kabul ediyor. Öğrenci seçtiği programları yan yana getirir. Derece, kampüs ve dönemi ayırır.
+
+5. Akademik geçmişini koşullarla karşılaştırmak zor. Öğrenci cV alanlarını onaylar ve profilini düzenler. Farklı puan ölçeklerini ayrıca inceler.
+
+6. Bursun neleri karşıladığı belirsiz. Öğrenci destek türünü aday koşuluyla birlikte okur. Bursu kesin gelir saymadan bütçe yapar.
+
+7. Staj ve proje ilanları farklı kanallarda. Öğrenci kayıtlı fırsatları türe göre süzer. Çağrının açık olduğunu kaynağından teyit eder.
+
+8. Belgeler son güne yetişmeyebilir. Öğrenci sınav, transkript ve referans için görev açar. Kişisel hedefi resmî tarihten ayırır.
+
+9. Vize ve yerleşme işlemleri karmaşık. Öğrenci mevcut resmî yönlendirmeleri izler. Oturum, sigorta ve çalışma iznini yetkili kurumdan öğrenir.
+
+10. Konaklama ve ulaşım giderleri belirsiz. Öğrenci kampüs ve yaşam bağlantılarını inceler. Eksik giderleri bütçede açık bırakır.
+
+11. Öğrencilerin gerçek deneyimlerine erişmek zor. Öğrenci bugün kurum kaynaklarını inceleyebilir. Yorum ve birebir görüşme gelecek çalışmadır.
+
+6. Örnek kullanım senaryosu
+
+Türkiye’de bilgisayar mühendisliği okuyan ve veri bilimi alanında yüksek lisans yapmak isteyen bir öğrenciyi ele alalım. Adayın amacı, öğrenim bütçesi içinde kalabileceği ve araştırmaya katılabileceği bir program bulmaktır. Aşağıdaki örnek, yerel uygulamada izlenebilen adımları gösterir.
+
+1. Öğrenci ülke ve şehir seçerek kurumları daraltır. Eğitim Fırsatları ekranında derece ve alan filtrelerini uygular. ODTÜ ve TUM için kayıtlı programları seçerek başvuru koşullarını yan yana okur.
+
+2. Metin içeren PDF özgeçmişini önizler, çıkarılan alanları düzeltir ve profilini onaylar. Bölümünü, not ortalamasını, dil düzeyini, sınav puanlarını ve dönemlik bütçesini kaydeder. Eşleşme ekranında tercihleriyle örtüşen noktaları ve ayrıca denetlemesi gereken koşulları görür.
+
+3. Aday, “Bu yüksek lisans başvurusunda hangi dil belgesini kontrol etmeliyim?” diye sorar. Danışman izinli rehberlerde arama yapar. Öğrenci, yanıttaki kaynak bağlantısından ilgili programı, aday grubunu ve dönemi kontrol eder. Kanıt yetersizse hangi ayrıntının teyit edilmesi gerektiğini görür.
+
+4. Öğrenci, “Dil sınavı sonucunun teslim tarihini enstitüden öğren” görevini oluşturur. Bu görev için seçtiği kişisel tarih, kurumun ilan ettiği son başvuru tarihinden ayrı tutulur. Burs başvurusu için ikinci bir görev açabilir.
+
+5. Kabul sonrasında kampüs ve yaşam ekranından barınma ve ulaşım bağlantılarına geçer. Vize veya oturum koşullarında kendi durumuna ilişkin kararı ilgili resmî kurumdan teyit eder.
+
+7. Bugünkü kapsam ve gelecek vizyonu
+
+Projenin uzun vadeli hedefi, öğrencinin ilgi alanından başlayıp programa, akademisyene, laboratuvara, açık projeye ve finansman seçeneğine kadar uzanan ilişkileri kurmaktır. Örneğin yapay zekâ alanında çalışmak isteyen bir öğrenci, seçtiği üniversitede bu konuda kimlerin araştırma yaptığını, hangi laboratuvarların stajyer aldığını ve bir TÜBİTAK 1001 projesinde öğrenci çağrısı bulunup bulunmadığını aynı yerden araştırabilmelidir.
+
+İlk sürümde dokuz ülkeden 7.374 eğitim kurumu aranabilir. Ayrıntılı içerik ODTÜ ve TUM için yedi program, iki burs, bir araştırma fırsatı, bir staj ve dört akademik profil olmak üzere 15 kayıttan oluşur. Profil karşılaştırması öğrencinin onayladığı değerlere ve tanımlı kurallara dayanır. Yerel dil modeli ise öğrencinin sorusuyla ilgili kaynakları seçerek danışmanlık yanıtının hazırlanmasına katkı sağlar.
+
+İleri aşamada izinli LinkedIn ve Instagram duyurularının izlenmesi, yeni fırsat ve son tarih bildirimleri, akademisyenlere e-posta taslağı hazırlama, motivasyon mektubu ve CV geri bildirimi hedeflenmektedir. Öğrenci yorumları ile doğrulanmış ve iletişime onay vermiş öğrencilerle VIP görüşmeler, kampüs deneyimini öğrenmeye yönelik önerilerdir. Bu işlevler için içerik denetimi, kişisel veri koruması ve katılımcı onayı ayrıca tasarlanmalıdır.
+
+Geleceğin, tek bir şemsiyenin altında.

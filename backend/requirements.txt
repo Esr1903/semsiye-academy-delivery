@@ -1,0 +1,15 @@
+fastapi==0.168.1
+uvicorn==0.58.0
+pydantic-settings==2.16.4
+pypdf==6.21.4
+
+# Yerel CPU araması (Python 3.11, Windows x64)
+numpy==2.2.6
+faiss-cpu==1.13.2
+torch==2.9.1
+transformers==4.57.3
+sentence-transformers==5.1.2
+
+# Test
+pytest==9.2.0
+httpx==0.29.0

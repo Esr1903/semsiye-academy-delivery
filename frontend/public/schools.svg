@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- Kurumları temsil etmeyen dekoratif kampüs çizimleri -->
+  <defs>
+    <g id="base" stroke="#355b45" stroke-linejoin="round" stroke-width="1.4">
+      <circle cx="48" cy="32" r="28" fill="#fae9b6" stroke="none"/>
+      <path d="M9 57h78M4 57h2m84 0h3M22 61h54"/>
+      <path d="M9 56q-6-4-1-9 0-12 6-18 5 7 4 17 5 8-2 10M79 56Q71 48 82 23q11 25 6 33" fill="#aac197"/>
+      <path d="M13 57V42m70 15V37m0 14 4-7m-74 4-3-3"/>
+      <path d="M17 36h62v21H17z" fill="#fff7dc"/>
+      <path d="M14 36l8-8h52l8 8z" fill="#d58c58"/>
+      <path d="M21 40h54m-53 3v10m6-10v10m40-10v10m6-10v10"/>
+    </g>
+  </defs>
+  <g id="0" stroke="#355b45" stroke-width="1.5" stroke-linejoin="round">
+    <use href="#base"/>
+    <path d="M33 23a15 15 0 0 1 30 0" fill="#83a782"/>
+    <path d="M41 23q0-22 7-15 7-7 7 15M48 4v19M31 23h34v5H31zm2 5h30v29H33z" fill="#fff7dc"/>
+    <path d="M27 37l21-12 21 12z" fill="#efc085"/>
+    <path d="M37 40v14m6-14v14m10-14v14m6-14v14M30 55h36M32 39h32" stroke-width="2.5"/>
+  </g>
+  <g id="1" stroke="#355b45" stroke-width="1.5" stroke-linejoin="round">
+    <use href="#base"/>
+    <path d="M21 57V21h12v36m30 0V21h12v36M35 57V14h26v43" fill="#fff3d2"/>
+    <path d="M19 21l8-14 8 14zm42 0 8-14 8 14zM34 14l7-11v6h14V3l7 11z" fill="#df995e"/>
+    <path d="M39 16h18M41 33V22l3-3 3 3v11m2 0V22l3-3 3 3v11M38 36h20M27 25v10m42-10v10M27 40v13m42-13v13"/>
+    <path d="M42 57V46l6-6 6 6v11" fill="#82a17e"/>
+  </g>
+  <g id="2" stroke="#355b45" stroke-width="1.5" stroke-linejoin="round">
+    <use href="#base"/>
+    <path d="M36 57V20h24v37" fill="#fff8de"/>
+    <path d="M32 20L48 3l16 17z" fill="#c7784b"/>
+    <circle cx="48" cy="30" r="7" fill="#efd398"/>
+    <path d="M48 25v5l4 2M34 40h28M39 44v9m18-9v9M48 4V1"/>
+    <path d="M44 56v-8a4 4 0 0 1 8 0v8" fill="#82a17e"/>
+  </g>
+</svg>

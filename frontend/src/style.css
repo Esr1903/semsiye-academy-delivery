@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #355b45;
+  --color-cream: #f8f6ec;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-forest);
+}
+
+button { cursor: pointer; }
+
+.hero {
+  display: grid;
+  align-items: center;
+  gap: 1.25rem;
+  padding-block: 2.25rem 1.5rem;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  font-size: clamp(.65rem, .95vw, .78rem);
+  line-height: 1.65;
+  font-weight: 650;
+  letter-spacing: .095em;
+  color: #94512f;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 2.25rem;
+  height: 2px;
+  background: #c7805a;
+  flex: none;
+}
+
+h1 {
+  margin-block: 1.25rem 2rem;
+  font-size: clamp(2.15rem, 11.2vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -.049em;
+}
+
+h1 em {
+  position: relative;
+  display: inline-block;
+}
+
+h1 em::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -.16em;
+  width: 104%;
+  height: .2em;
+  border-top: .07em solid #eac775;
+  border-radius: 50%;
+  transform: rotate(-3deg);
+}
+
+.status-dot {
+  width: .5rem;
+  height: .5rem;
+  border-radius: 50%;
+  background: #478151;
+  box-shadow: 0 0 0 4px #dfead7;
+  margin-left: .25rem;
+}
+
+@media (min-width: 52rem) {
+  .hero {
+    grid-template-columns: 49% 51%;
+    gap: 0;
+    padding-block: clamp(1.5rem, 6svh, 5rem);
+    min-height: min(100svh - 16rem, 44rem);
+  }
+
+  .hero img {
+    max-height: max(22rem, 88svh - 16rem);
+    object-fit: contain;
+  }
+
+  h1 {
+    font-size: clamp(2.75rem, min(5.45vw, 10svh), 4.5rem);
+    margin-block: 1.5rem 2.25rem;
+  }
+}
+
+@media (min-width: 52rem) and (max-height: 46rem) {
+  header { padding-block: 1rem; }
+  main { padding-bottom: 1.25rem; }
+  .hero { padding-block: 3.5svh; min-height: calc(100svh - 13rem); }
+  .hero img { max-height: max(21rem, 93svh - 13rem); }
+  h1 { margin-block: 1rem 1.6rem; }
+}
+
+@media (max-width: 51.99rem) {
+  .hero img {
+    width: min(80%, 24rem);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 22rem) {
+  header > div { font-size: 1.1rem; }
+  header > span { padding-inline: .4rem; }
+}

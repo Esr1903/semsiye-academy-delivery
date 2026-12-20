@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" fill="none">
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+      <path d="M0 0V4" stroke="#40624d" stroke-width="1"/>
+    </pattern>
+    <path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#d79930"/>
+    <g id="tree" fill="#54775d" stroke="#355b45"><path d="M0 0V-57M0-56L-8-32L-4-34L-12-17L-7-21L-15-5L0-10L15-5L7-21L12-17L4-34L8-32Z"/><path d="M0-50V-10L12-7L4-22L9-20L2-36L6-34Z" fill="url(#hatch)"/></g>
+  </defs>
+  <circle cx="277" cy="99" r="79" fill="#f6e4b2"/>
+  <path d="M107 138Q192-37 376 69M187 67Q316-16 426 101" stroke="#bda265" stroke-dasharray="3 5"/>
+  <path fill="#dde4cf" d="M27 163L94 128L136 139L204 108L290 143L335 125L379 140L413 123L468 163"/>
+  <g stroke="#879a7e" stroke-linejoin="round">
+    <path d="M48 152L94 128L136 139L204 108L244 124M284 144L335 125L379 140L413 123L456 158"/>
+    <path d="M50 160Q151 125 211 157T348 152Q390 130 459 162" fill="#c3cfb7"/>
+  </g>
+  <use href="#tree" transform="translate(397 163) scale(.84)"/><use href="#tree" transform="translate(418 163) scale(.58)"/>
+  <g stroke="#315641" stroke-width="1.8" stroke-linejoin="round">
+    <path fill="#f9f6e9" d="M100 163V120H180V163M106 120V110A34 34 0 0 1 174 110V120"/>
+    <path d="M140 76Q167 80 167 119H140Z" fill="url(#hatch)"/>
+    <path d="M138 76Q117 79 117 120M138 76Q152 79 152 119M140 76V64L150 68L140 70"/>
+    <path fill="#d6a549" d="M100 117H180V123H100ZM96 158H184V163H96Z"/>
+    <path fill="#42644e" d="M110 152V130H117V152ZM126 152V130H133V152ZM144 152V130H151V152ZM160 152V130H167V152Z"/>
+    <path d="M22 163H462M94 170H235M265 170H420M201 177H321"/>
+  </g>
+  <use href="#tree" transform="translate(83 163) scale(.68)"/><use href="#tree" transform="translate(182 163) scale(.87)"/>
+  <g stroke="#284936" stroke-width="2.3" stroke-linejoin="round">
+    <path fill="#d6a34e" d="M272 84L223 163H230L280 92L319 163H326L282 84ZM274 93H281V163H274Z"/>
+    <path d="M243 136L277 129L310 136"/>
+    <circle cx="277" cy="89" r="11" fill="#48705a"/>
+    <circle cx="277" cy="89" r="4" fill="#f2cf7f"/>
+    <g transform="rotate(-24 276 73)">
+      <path fill="#fcf6e3" d="M192 67H225V79H192Z"/>
+      <path fill="#365e49" d="M186 64H195V82H186ZM218 61H288V85H218Z"/>
+      <path fill="#e2b354" d="M238 61V85H245V61ZM263 57H358V89H263Z"/>
+      <path fill="#fff1bd" d="M270 62H349V68H270Z" stroke="none"/>
+      <path fill="url(#hatch)" d="M264 78H355V88H264Z" stroke="none"/>
+      <path fill="#456b54" d="M349 53H362V93H349ZM279 57H286V89H279Z"/>
+      <ellipse cx="362" cy="73" rx="5" ry="20" fill="#f8f6ec"/>
+    </g>
+  </g>
+  <use href="#star" x="395" y="29"/><use href="#star" x="81" y="83"/><use href="#star" x="217" y="39"/>
+  <use href="#star" transform="translate(418 59) scale(.6)"/><use href="#star" transform="translate(162 43) scale(.5)"/>
+  <path stroke="#bf8c33" d="M352 106L371 86L400 91L429 72"/>
+  <g fill="#b8862c"><circle cx="352" cy="106" r="3"/><circle cx="371" cy="86" r="3"/><circle cx="400" cy="91" r="3"/><circle cx="429" cy="72" r="3"/></g>
+</svg>

@@ -1,0 +1,28 @@
+.study { max-width: 60rem; margin: 2rem auto 5rem; color: #244938; overflow-wrap: anywhere; }
+.study h1,.study h2 { font-family: var(--font-serif); }
+.study h1 { font-size: clamp(2.3rem,5vw,3.6rem); margin: .7rem 0 1.5rem; }
+.study h2 { font-size: 1.45rem; line-height: 1.3; margin: .3rem 0 .7rem; }
+.study nav,.studyGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.study nav { grid-template-columns: repeat(4,minmax(0,1fr)); gap: .3rem; margin-bottom: 1.5rem; }
+.study a { text-decoration: underline; text-underline-offset: .22rem; }
+.study nav a { display: flex; justify-content: center; align-items: center; gap: .4rem; text-decoration: none; padding: .7rem .25rem; border-bottom: 3px solid #d9ddcf; }
+.study nav [aria-current] { border-color: #d7a240; font-weight: 650; background: #f8ebc8; border-radius: .75rem .75rem 0 0; }
+.studyCard { background: #fffef9; padding: clamp(1rem,3vw,2rem); border: 1px solid #dedfd1; border-radius: 1rem; }
+.study > .studyCard { margin: 1rem 0; }
+.study p { line-height: 1.6; margin: .55rem 0 .95rem; color: #506257; }
+.study [role=status],.study [role=alert] { color: #80491f; font-weight: 600; }
+.study label { display: block; font-weight: 600; font-size: .92rem; margin-block: .45rem; min-width: 0; }
+.study input,.study select { width: 100%; min-width: 0; display: block; padding: .74rem; margin-top: .32rem; font-size: 1rem; font-weight: 400; background: #fff; border: 1px solid #bbc7b8; border-radius: .65rem; }
+.study button,.study input::file-selector-button { margin: .65rem .45rem 0 0; padding: .68rem 1rem; border-radius: .65rem; color: white; background: #28543f; cursor: pointer; }
+.study input::file-selector-button,.study button + button { background: #e9edde; color: #244938; }
+.study input::file-selector-button { margin-top: 0; }
+.study button:disabled { opacity: .55; }
+.study :focus-visible { outline: 3px solid #977027; outline-offset: 2px; }
+@media(max-width: 50rem) {
+  .study nav { grid-template-columns: repeat(2,minmax(0,1fr)); font-size: .84rem; }
+  .studyGrid { grid-template-columns: minmax(0,1fr); gap: .45rem; }
+}
+@media(min-width:64.01rem) and (max-width:78rem) {
+  .masthead nav { gap: .8rem; font-size: .82rem; }
+  .masthead .brand { font-size: 1.35rem; }
+}

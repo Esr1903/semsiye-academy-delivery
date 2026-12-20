@@ -1,0 +1,17 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fontspec,graphicx,amsmath,setspace,tabularx,booktabs,float,xurl,hyperref}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\hypersetup{hidelinks}
+\onehalfspacing\pagestyle{plain}\setlength{\emergencystretch}{4em}
+\renewcommand{\contentsname}{İçindekiler}\renewcommand{\listfigurename}{Şekiller Listesi}\renewcommand{\listtablename}{Tablolar Listesi}
+\renewcommand{\figurename}{Şekil}\renewcommand{\tablename}{Tablo}
+\newcommand{\ders}{Prompt Engineering}\newcommand{\ogrenci}{Esra Karadağ}\newcommand{\numara}{1306220178}\newcommand{\hoca}{Doç. Dr. Muhammed Erdem İsenkul}
+\begin{document}
+\begin{titlepage}\centering
+T.C.\par\medskip İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA\par\medskip MÜHENDİSLİK FAKÜLTESİ\par\medskip BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ\par\vfill\Large\bfseries ŞEMSİYE ACADEMY\par\bigskip LLM ve RAG Destekli Kişiselleştirilmiş Eğitim Danışmanlığı Platformu\par\bigskip PROJE RAPORU\par\vfill\normalsize\mdseries
+Ders Adı : \ders\par Hazırlayan : \ogrenci\par Öğrenci Numarası : \numara\par Akademisyen Adı : \hoca\par\vfill 2026
+\end{titlepage}
+\tableofcontents\clearpage\listoffigures\clearpage\listoftables\clearpage
+\input{chapters/rapor}
+\end{document}

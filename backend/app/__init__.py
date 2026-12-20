@@ -1,0 +1,1 @@
+"""Şemsiye Academy API uygulaması."""
